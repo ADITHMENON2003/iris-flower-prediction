@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    background: url(https://t3.ftcdn.net/jpg/00/32/93/42/360_F_32934220_OkzW697l9CQcr8VpbOUwEnCuHYsl8DJM.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: rgb(199, 157, 232);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    width: 350px;
+}
+
+h1 {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 20px;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+label {
+    display: block;
+    color:white;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #784cbe;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+input[type="submit"]:hover {
+    background: rgb(186, 130, 238);
+}
+
+.result {
+    margin-top: 20px;
+    padding: 15px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+    background: rgba(120, 76, 190, 0.9);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.result-setosa {
+    background: #28a745;
+    color: white;
+}
+
+.result-versicolor {
+    background: #ffc107;
+    color: black;
+}
+
+.result-virginica {
+    background: #dc3545;
+    color: white;
+}
+.result h2 {
+    margin: 0 0 10px 0;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.result p {
+    margin: 0;
+    color: #f8f8f8;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+}
